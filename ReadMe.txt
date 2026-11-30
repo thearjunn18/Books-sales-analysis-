@@ -25,28 +25,4 @@
     6 - Top 10 books with most Prices 
     7 - created heatmap btw genre and year 
     #8 - creating a new dataset with books that are among highest in the each category , and making appo. charts from them
-
-
-* Structure : 
-Your notebook should follow this order:
-1. Title, your name, group number and dataset link
-2. About the dataset and problem statement
-3. Importing libraries and loading data
-4. Data inspection
-5. Data cleaning
-6. Preprocessing and new columns
-7. Analysis (5 questions)
-8. Visualizations (6+ charts)
-9. Conclusion and key insights
-
-
-* Quick checklist
-Dataset link and problem statement written
-Data inspected (head, info, describe)
-Missing values and duplicates handled, with reasons
-At least 2 new columns created
-5 questions answered
-6 or more charts with title, labels and explanation
-5 insights and conclusion written
-All cells run from top to bottom
-File named correctly
+    
