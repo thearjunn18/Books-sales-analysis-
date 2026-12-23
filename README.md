@@ -97,7 +97,7 @@ pip install -r requirements.txt
 **6. Run the Streamlit app**
 
 ```bash
-streamlit run app.py
+https://amazon-book-analytics.streamlit.app/
 ```
 
 The dashboard should open in your browser.
