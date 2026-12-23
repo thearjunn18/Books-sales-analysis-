@@ -97,7 +97,7 @@ pip install -r requirements.txt
 **6. Run the Streamlit app**
 
 ```bash
-https://amazon-book-analytics.streamlit.app/
+streamlit run app.py
 ```
 
 The dashboard should open in your browser.
@@ -124,7 +124,7 @@ Therefore, the analysis is based on ratings, reviews, prices, and appearances in
 
 You can explore the interactive dashboard here:
 
-**[Add your Streamlit Cloud link here]**
+**https://amazon-book-analytics.streamlit.app/**
 
 ---
 
