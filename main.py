@@ -357,7 +357,7 @@ with tab2:
             x="Genre",
             y="Average_Rating",
             color="Genre",
-            text_auto=".2f",
+            text_auto=True,
             title="Average Rating by Genre",
             template="plotly_white"
         )
