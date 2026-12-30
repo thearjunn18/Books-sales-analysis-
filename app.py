@@ -4,9 +4,7 @@ import pandas as pd
 import plotly.express as px
 import plotly.graph_objects as go
 
-# =====================================================
-# 1. PAGE CONFIGURATION
-# =====================================================
+
 
 st.set_page_config(
     page_title="Amazon Bestseller Analytics",
@@ -15,9 +13,7 @@ st.set_page_config(
     initial_sidebar_state="expanded"
 )
 
-# =====================================================
-# 2. CUSTOM STYLING
-# =====================================================
+
 
 st.markdown("""
 <style>
@@ -49,9 +45,6 @@ st.markdown("""
 """, unsafe_allow_html=True)
 
 
-# =====================================================
-# 3. LOAD AND PREPARE DATA
-# =====================================================
 
 @st.cache_data
 def load_data():
@@ -107,9 +100,7 @@ except Exception as e:
     st.stop()
 
 
-# =====================================================
-# 4. SIDEBAR FILTERS
-# =====================================================
+
 
 st.sidebar.title("Analytics 📚")
 st.sidebar.caption("Analysis of Amazon Top 50 bestselling books")
@@ -135,7 +126,7 @@ selected_genres = st.sidebar.multiselect(
     default=all_genres
 )
 
-# Apply filters
+
 filtered = df[
     df["Year"].between(*year_range)
     & df["Genre"].isin(selected_genres)
@@ -152,7 +143,7 @@ st.sidebar.caption(
 )
 
 
-# HEADER
+
 st.title("📚 Amazon Bestseller Analytics")
 
 
@@ -167,7 +158,7 @@ st.divider()
 
 
 
-# KPI METRICS
+
 
 
 st.subheader("Key Performance Indicators")
@@ -203,7 +194,7 @@ st.divider()
 
 
 
-#  TABS
+
 
 tab1, tab2, tab3, tab4 = st.tabs([
     "📊 Overview",
@@ -214,7 +205,7 @@ tab1, tab2, tab3, tab4 = st.tabs([
 
 
 
-# OVERVIEW
+
 
 with tab1:
 
@@ -323,7 +314,7 @@ with tab1:
 
 
 
-# GENRE ANALYSIS AND HEATMAP
+
 
 
 with tab2:
@@ -387,7 +378,7 @@ with tab2:
     st.divider()
 
 
-    # IMPROVED HEATMAP
+
 
     st.subheader("Genre Distribution Across Years")
 
@@ -434,7 +425,7 @@ with tab2:
         color_scale = "RdYlGn"
         text_format = ".2f"
 
-    # Build interactive heatmap
+
     fig = go.Figure(
         data=go.Heatmap(
             z=heatmap_data.values,
@@ -502,7 +493,7 @@ with tab2:
 
 
 
-# BOOK AND AUTHOR ANALYSIS
+
 
 
 with tab3:
@@ -511,7 +502,7 @@ with tab3:
 
     col1, col2 = st.columns(2)
 
-    # Most frequently appearing books
+
     with col1:
 
         top_books = (
@@ -540,7 +531,7 @@ with tab3:
             use_container_width=True
         )
 
-    # Most frequent authors
+
     with col2:
 
         top_authors = (
@@ -577,7 +568,7 @@ with tab3:
 
 
 
-# TAB 4: DATASET EXPLORER
+
 
 
 with tab4:
@@ -618,7 +609,7 @@ with tab4:
         hide_index=True
     )
 
-    # Download filtered dataset
+
     csv = explore_df.to_csv(index=False).encode("utf-8")
 
     st.download_button(
@@ -630,7 +621,7 @@ with tab4:
 
 
 
-# 8. FOOTER
+
 
 
 st.divider()
