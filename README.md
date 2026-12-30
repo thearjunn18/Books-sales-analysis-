@@ -10,19 +10,7 @@ My main aim was to practice Python and learn how data can be explored, analysed,
 
 I also created a simple interactive dashboard using Streamlit so that the analysis can be explored more easily.
 
-## Dataset
 
-The dataset contains information about Amazon's Top 50 bestselling books from 2009 to 2019.
-
-Some of the columns included are:
-
-- **Name:** Name of the book
-- **Author:** Author of the book
-- **User Rating:** Average user rating
-- **Reviews:** Number of reviews
-- **Price:** Book price
-- **Year:** Year of the record
-- **Genre:** Fiction or Non-Fiction
 
 ## What I Explored
 
